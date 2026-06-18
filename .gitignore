@@ -1,0 +1,16 @@
+.env
+*.env
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+.mobalyz_token
+logs/
+*.log
+test_output/
+dist/
+*.egg-info/
+.idea/
+.DS_Store
+debug_*

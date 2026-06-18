@@ -1,0 +1,19 @@
+aiohttp
+boto3
+snowflake-connector-python
+python-dotenv
+reportlab
+xhtml2pdf
+# Document processing
+pdfplumber
+Pillow
+pypdfium2        # PDF → image render for scanned PDFs
+pypdf          # PDF page extraction (ID pages from combined PDFs)
+numpy         # Required by PaddleOCR for image array conversion
+# OCR — primary
+# Pinned to 2.x: stable API, tested on Python 3.11 (Docker). PaddlePaddle 3.x
+# has runtime issues on Windows and requires Python ≤3.12.
+paddlepaddle   # CPU-only PaddlePaddle runtime (Python 3.8–3.11)
+paddleocr      # PaddleOCR: detection + recognition + angle classifier
+# OCR — fallback (used if PaddleOCR is unavailable or import fails)
+pytesseract
